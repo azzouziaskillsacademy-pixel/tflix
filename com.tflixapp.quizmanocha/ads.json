@@ -1,0 +1,202 @@
+{
+  "Quizzes": [
+    {
+      "QuizOptions": ["Brazil", "Germany", "France", "Argentina"],
+      "QuizQuestion": "Which country has won the most FIFA World Cups?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["4 years", "2 years", "3 years", "5 years"],
+      "QuizQuestion": "How often is the FIFA World Cup held?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["11", "9", "10", "12"],
+      "QuizQuestion": "How many players are on the field for one soccer team?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["90 minutes", "80 minutes", "100 minutes", "70 minutes"],
+      "QuizQuestion": "How long is a standard soccer match (excluding extra time)?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["Offside", "Foul", "Handball", "Yellow card"],
+      "QuizQuestion": "What is it called when an attacking player is behind the last defender when the ball is played?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["Goalkeeper", "Striker", "Midfielder", "Defender"],
+      "QuizQuestion": "Which position is the only one allowed to touch the ball with their hands?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["Penalty kick", "Free kick", "Corner kick", "Goal kick"],
+      "QuizQuestion": "What is awarded when a foul is committed inside the penalty box?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["Throw-in", "Goal kick", "Corner kick", "Free kick"],
+      "QuizQuestion": "What is awarded when the ball goes out of play over the sideline?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["Corner kick", "Goal kick", "Throw-in", "Penalty"],
+      "QuizQuestion": "What is awarded when the ball goes out of play over the goal line after being touched by a defender?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["Corner kick", "Goal kick", "Throw-in", "Penalty"],
+      "QuizQuestion": "What is awarded when the ball goes out of play over the goal line after being touched by an attacker?",
+      "UizAnswerIndex": 1
+    },
+    {
+      "QuizOptions": ["Red card", "Yellow card", "Blue card", "Green card"],
+      "QuizQuestion": "Which card means a player is sent off the field?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["Yellow card", "Red card", "Blue card", "White card"],
+      "QuizQuestion": "Which card is a warning for a player?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["Penalty spot", "Center circle", "Goal line", "Corner arc"],
+      "QuizQuestion": "From where is a penalty kick taken?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["FIFA", "UEFA", "CONMEBOL", "AFC"],
+      "QuizQuestion": "Which organization is the governing body of world soccer?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["Qatar", "Russia", "Brazil", "Germany"],
+      "QuizQuestion": "Which country hosted the 2022 FIFA World Cup?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["France", "Croatia", "Belgium", "England"],
+      "QuizQuestion": "Which country won the FIFA World Cup in 2018?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["Argentina", "France", "Croatia", "Morocco"],
+      "QuizQuestion": "Which country won the FIFA World Cup in 2022?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["32", "24", "48", "16"],
+      "QuizQuestion": "How many teams participate in the FIFA World Cup finals?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["Female", "Male", "Youth", "Veteran"],
+      "QuizQuestion": "The FIFA Women's World Cup is for which gender?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["USA", "Germany", "Japan", "Norway"],
+      "QuizQuestion": "Which country won the first FIFA Women's World Cup in 1991?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["Offside rule", "Handball rule", "Penalty rule", "Substitution rule"],
+      "QuizQuestion": "Which rule prevents attacking players from 'goal hanging' near the opponent's goal?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["5", "3", "7", "4"],
+      "QuizQuestion": "How many substitutes are typically allowed in a professional soccer match?",
+      "UizAnswerIndex": 1
+    },
+    {
+      "QuizOptions": ["Extra time", "Penalty shootout", "Golden goal", "Silver goal"],
+      "QuizQuestion": "What is used to decide a winner if a match ends in a draw in knockout tournaments?",
+      "UizAnswerIndex": 1
+    },
+    {
+      "QuizOptions": ["Winter", "Summer", "Spring", "Autumn"],
+      "QuizQuestion": "In which season is the FIFA World Cup typically held?",
+      "UizAnswerIndex": 1
+    },
+    {
+      "QuizOptions": ["12 yards", "10 yards", "8 yards", "15 yards"],
+      "QuizQuestion": "How far is the penalty spot from the goal line?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["8 feet x 24 feet", "7 feet x 21 feet", "10 feet x 30 feet", "6 feet x 18 feet"],
+      "QuizQuestion": "What is the standard size of a soccer goal?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["Size 5", "Size 4", "Size 6", "Size 3"],
+      "QuizQuestion": "What is the standard size of a soccer ball used in professional matches?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["Captain", "Coach", "Referee", "Manager"],
+      "QuizQuestion": "Who leads the team on the field and wears an armband?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["100-130 yards", "50-80 yards", "150-200 yards", "30-50 yards"],
+      "QuizQuestion": "What is the typical length of a soccer field?",
+      "UizAnswerIndex": 0
+    },
+    {
+      "QuizOptions": ["50-100 yards", "30-60 yards", "100-150 yards", "20-40 yards"],
+      "QuizQuestion": "What is the typical width of a soccer field?",
+      "UizAnswerIndex": 0
+    }
+  ],
+  "PlayerConfig": {
+    "ShowQuiz": true,
+    "ClickCount": 3,
+    "ShowEvents": false,
+    "ShowScores": false,
+    "ShowUpdate": false,
+    "UpdateLink": "",
+    "ShowChannels": false,
+    "PlayerPackage": "com.sportzfy.tv",
+    "ShowCustomAds": false,
+    "UpdateVersion": 1,
+    "ShowAutoEvents": false,
+    "server_priority": {
+      "str": 2,
+      "manual": 1,
+      "timstreamer": 3
+    },
+    "ShowAutoChannels": false,
+    "ShowManualEvents": false,
+    "ShowManualChannels": false,
+    "PlayerChannelsAndEventsInPlayer": false
+  },
+  "CustomInterAds": [
+    {
+      "ShowQr": true,
+      "InterstitialLink": "https://glovo.com",
+      "ShowImageOrVideo": 0,
+      "InterstitialImageLink": "https://i.ytimg.com/vi/gQqlVIKBm7E/maxresdefault.jpg",
+      "InterstitialVideoLink": "https://video.adsoftheworld.com/hx9h2ctz5mkiuojooqeaso8jpk96.mp4",
+      "InterstitialQrImageForTv": "https://i.imgur.com/xWFMqjF.png"
+    },
+    {
+      "ShowQr": false,
+      "InterstitialLink": "https://glovo.com",
+      "ShowImageOrVideo": 0,
+      "InterstitialImageLink": "https://i.ytimg.com/vi/gQqlVIKBm7E/maxresdefault.jpg",
+      "InterstitialVideoLink": "https://video.adsoftheworld.com/eeqz98r9d9c779wt29ousfqkjxm3.mp4",
+      "InterstitialQrImageForTv": "https://i.imgur.com/xWFMqjF.png"
+    },
+    {
+      "ShowQr": false,
+      "InterstitialLink": "https://glovo.com",
+      "ShowImageOrVideo": 1,
+      "InterstitialImageLink": "https://image.adsoftheworld.com/gooc3m74ymk8fjkps26s3ju3oq9z",
+      "InterstitialVideoLink": "https://video.adsoftheworld.com/eeqz98r9d9c779wt29ousfqkjxm3.mp4",
+      "InterstitialQrImageForTv": "https://i.imgur.com/xWFMqjF.png"
+    }
+  ]
+}
